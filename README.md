@@ -39,6 +39,7 @@ nohup npm run web:dev > web-dev.log 2>&1 & echo $!
 
 sudo ss -ltnp 'sport = :3000'
 
+lsof -i :3000 -t
 ---
 
 ## API接口
